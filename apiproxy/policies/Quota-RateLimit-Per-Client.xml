@@ -1,0 +1,6 @@
+<Quota name="Quota-RateLimit-Per-Client">
+  <Identifier ref="request.header.client"/>
+  <Interval>1</Interval>
+  <TimeUnit>hour</TimeUnit>
+  <Allow count="3"/>
+</Quota>
