@@ -3,10 +3,12 @@
   <DisplayName>SpikeArrest-Throttling-RateLimit-Control-Policy</DisplayName>
   <Properties/>
   <UseEffectiveCount>true</UseEffectiveCount> <!-- -->
-  <Rate>3pm</Rate> <!-- 3 requests per minute -->
-  <!--
+  <Rate>3pm</Rate>  <!-- 3 requests per minute -->
   <Identifier ref="request.header.client" />
   <MessageWeight ref="request.header.weight"/>
+  <!-- <MessageWeight ref="flow.apigee.weight"/> -->
+  <!-- 
+  Example of dynamic rate limit based on a custom header value. Uncomment the line below and set the custom header in the request to use it. The header value should be in the format accepted by SpikeArrest, e.g., "5pm" for 5 requests per minute.
   <Rate ref="request.header.custom_rate">3pm</Rate> 
   -->
 </SpikeArrest>
