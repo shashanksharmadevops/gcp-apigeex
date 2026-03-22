@@ -5,10 +5,16 @@
 <PreFlow name="PreFlow">
 <Request>
 <Step>
+<Name>JavaScript-Set-Weight</Name>
+</Step>
+<Step>
 <Name>AccessControl-IP-Based-Restriction-Policy</Name>
 </Step>
 <Step>
 <Name>SpikeArrest-Throttling-RateLimit-Control-Policy</Name>
+</Step>
+<Step>
+<Name>Quota-RateLimit-Per-Client</Name>
 </Step>
 </Request>
 <Response/>

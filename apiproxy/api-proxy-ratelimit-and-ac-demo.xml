@@ -4,8 +4,10 @@
 <Description>API Proxy demonstrating rate limiting and access control policies. </Description>
 <BasePaths>/demo</BasePaths>
 <Policies>
+<Policy>JavaScript-Set-Weight</Policy>
 <Policy>AccessControl-IP-Based-Restriction-Policy</Policy>
 <Policy>SpikeArrest-Throttling-RateLimit-Control-Policy</Policy>
+<Policy>Quota-RateLimit-Per-Client</Policy>
 </Policies>
 <ProxyEndpoints>
   <ProxyEndpoint>demo-endpoint</ProxyEndpoint>
